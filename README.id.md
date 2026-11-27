@@ -45,7 +45,7 @@ Hasilnya ditampilkan di bawah ekspresi saat Anda mengetik. Menekan lama pada lay
 <details>
 <summary><b>Penampilan</b></summary>
 
-Pengaturan dibuka dengan tombol "Pengaturan" di layar. Kedua tema tersebut menggunakan [Okto](https://sailxx.github.io/Okto/) tata letak: tombol bulat, tampilan tanpa bingkai dengan angka besar, font Golos Text dan JetBrains Mono. Aksennya berwarna oranye dari ikon aplikasi: tombol sama dengan dan tanda operator. Tombol bulat yang ditekan akan membentuk persegi bulat.
+Pengaturan dibuka dengan tombol "Pengaturan" di layar. Kedua tema tersebut menggunakan [Okto](https://sailxx-apps.github.io/Okto/) tata letak: tombol bulat, tampilan tanpa bingkai dengan angka besar, font Golos Text dan JetBrains Mono. Aksennya berwarna oranye dari ikon aplikasi: tombol sama dengan dan tanda operator. Tombol bulat yang ditekan akan membentuk persegi bulat.
 
 - **Gelap** — latar belakang grafit, angka terang.
 - **Lampu** — tata letak yang sama dengan latar belakang terang; oranye operator digelapkan agar mudah dibaca.

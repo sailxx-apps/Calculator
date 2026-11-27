@@ -45,7 +45,7 @@ Taispeántar an toradh faoin slonn agus tú ag clóscríobh. Cóipeann preas fad
 <details>
 <summary><b>Dealramh</b></summary>
 
-Osclaítear na socruithe leis an gcnaipe “Settings” ar an taispeáint. Úsáideann an dá théama an [Okto](https://sailxx.github.io/Okto/) leagan amach: eochracha cruinn, taispeáint gan fráma le digití móra, clónna Golos Text agus JetBrains Mono. Is é an accent an oráiste ó dheilbhín na haipe: an eochair chomhionann agus comharthaí an oibreora. Fásann eochair chruinn brúite isteach i gcearnóg chothromú.
+Osclaítear na socruithe leis an gcnaipe “Settings” ar an taispeáint. Úsáideann an dá théama an [Okto](https://sailxx-apps.github.io/Okto/) leagan amach: eochracha cruinn, taispeáint gan fráma le digití móra, clónna Golos Text agus JetBrains Mono. Is é an accent an oráiste ó dheilbhín na haipe: an eochair chomhionann agus comharthaí an oibreora. Fásann eochair chruinn brúite isteach i gcearnóg chothromú.
 
 - **Dorcha** — cúlra graifít, digití solais.
 - **Solas** — an leagan amach céanna ar chúlra éadrom; tá an t-oibreoir oráiste dorcha le haghaidh inléiteacht.

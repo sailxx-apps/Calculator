@@ -45,7 +45,7 @@ Le résultat s'affiche sous l'expression pendant que vous tapez. Un appui long s
 <details>
 <summary><b>Apparence</b></summary>
 
-Les paramètres s'ouvrent avec le bouton « Paramètres » sur l'écran. Les deux thèmes utilisent le [Okto](https://sailxx.github.io/Okto/) disposition : touches rondes, affichage sans cadre avec de grands chiffres, polices Golos Text et JetBrains Mono. L'accent est l'orange de l'icône de l'application : la touche égale et les signes de l'opérateur. Une touche ronde enfoncée se serre dans un carré arrondi.
+Les paramètres s'ouvrent avec le bouton « Paramètres » sur l'écran. Les deux thèmes utilisent le [Okto](https://sailxx-apps.github.io/Okto/) disposition : touches rondes, affichage sans cadre avec de grands chiffres, polices Golos Text et JetBrains Mono. L'accent est l'orange de l'icône de l'application : la touche égale et les signes de l'opérateur. Une touche ronde enfoncée se serre dans un carré arrondi.
 
 - **Sombre** — fond graphite, chiffres clairs.
 - **Lumière** — la même disposition sur fond clair ; l'opérateur orange est assombri pour plus de lisibilité.

@@ -45,7 +45,7 @@ Das Ergebnis wird während der Eingabe unter dem Ausdruck angezeigt. Ein langer 
 <details>
 <summary><b>Aussehen</b></summary>
 
-Die Einstellungen werden mit der Schaltfläche „Einstellungen“ auf dem Display geöffnet. Beide Themen verwenden die [Okto](https://sailxx.github.io/Okto/) Layout: runde Tasten, rahmenloses Display mit großen Ziffern, Schriftarten Golos Text und JetBrains Mono. Der Akzent ist das Orange des App-Symbols: die Gleichheitstaste und die Operatorzeichen. Eine gedrückte runde Taste drückt sich in ein abgerundetes Quadrat.
+Die Einstellungen werden mit der Schaltfläche „Einstellungen“ auf dem Display geöffnet. Beide Themen verwenden die [Okto](https://sailxx-apps.github.io/Okto/) Layout: runde Tasten, rahmenloses Display mit großen Ziffern, Schriftarten Golos Text und JetBrains Mono. Der Akzent ist das Orange des App-Symbols: die Gleichheitstaste und die Operatorzeichen. Eine gedrückte runde Taste drückt sich in ein abgerundetes Quadrat.
 
 - **Dunkel** — Graphithintergrund, helle Ziffern.
 - **Licht** — das gleiche Layout auf hellem Hintergrund; Das Operator-Orange ist zur besseren Lesbarkeit abgedunkelt.

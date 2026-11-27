@@ -45,7 +45,7 @@
 <details>
 <summary><b>外貌</b></summary>
 
-通过显示屏上的“设置”按钮打开设置。两个主题都使用 [Okto](https://sailxx.github.io/Okto/) 布局：圆形按键、大数字无框显示屏、Golos Text 和 JetBrains Mono 字体。重音是应用程序图标中的橙色：等号键和运算符号。按下的圆形键会挤压成圆角正方形。
+通过显示屏上的“设置”按钮打开设置。两个主题都使用 [Okto](https://sailxx-apps.github.io/Okto/) 布局：圆形按键、大数字无框显示屏、Golos Text 和 JetBrains Mono 字体。重音是应用程序图标中的橙色：等号键和运算符号。按下的圆形键会挤压成圆角正方形。
 
 - **黑暗的** — 石墨背景，浅色数字。
 - **光** — 浅色背景上的相同布局；为了便于阅读，操作员橙色变暗。

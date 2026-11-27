@@ -45,7 +45,7 @@ Rezultatul este afișat sub expresie în timp ce tastați. O apăsare lungă pe 
 <details>
 <summary><b>Aspect</b></summary>
 
-Setările se deschid cu butonul „Setări” de pe afișaj. Ambele teme folosesc [Okto](https://sailxx.github.io/Okto/) aspect: taste rotunde, un afișaj fără cadru cu cifre mari, fonturi Golos Text și JetBrains Mono. Accentul este portocaliul din pictograma aplicației: tasta egal și semnele operatorului. O tastă rotundă apăsată se strânge într-un pătrat rotunjit.
+Setările se deschid cu butonul „Setări” de pe afișaj. Ambele teme folosesc [Okto](https://sailxx-apps.github.io/Okto/) aspect: taste rotunde, un afișaj fără cadru cu cifre mari, fonturi Golos Text și JetBrains Mono. Accentul este portocaliul din pictograma aplicației: tasta egal și semnele operatorului. O tastă rotundă apăsată se strânge într-un pătrat rotunjit.
 
 - **Întuneric** — fundal grafit, cifre ușoare.
 - **Aprinde** — același aspect pe un fundal deschis; portocaliul operator este întunecat pentru lizibilitate.

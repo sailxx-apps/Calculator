@@ -45,7 +45,7 @@ Wynik jest wyświetlany pod wyrażeniem podczas wpisywania. Długie naciśnięci
 <details>
 <summary><b>Wygląd</b></summary>
 
-Ustawienia otwiera się przyciskiem „Ustawienia” na wyświetlaczu. Obydwa motywy korzystają z [Okto](https://sailxx.github.io/Okto/) układ: okrągłe klawisze, bezramkowy wyświetlacz z dużymi cyframi, czcionki Golos Text i JetBrains Mono. Akcentem jest pomarańcza z ikony aplikacji: klawisz równości i znak operatora. Wciśnięty okrągły klawisz wciska się w zaokrąglony kwadrat.
+Ustawienia otwiera się przyciskiem „Ustawienia” na wyświetlaczu. Obydwa motywy korzystają z [Okto](https://sailxx-apps.github.io/Okto/) układ: okrągłe klawisze, bezramkowy wyświetlacz z dużymi cyframi, czcionki Golos Text i JetBrains Mono. Akcentem jest pomarańcza z ikony aplikacji: klawisz równości i znak operatora. Wciśnięty okrągły klawisz wciska się w zaokrąglony kwadrat.
 
 - **Ciemny** — grafitowe tło, jasne cyfry.
 - **Światło** — ten sam układ na jasnym tle; pomarańczowy operator jest przyciemniony dla czytelności.

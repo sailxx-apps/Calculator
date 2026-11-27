@@ -45,7 +45,7 @@ Il risultato viene visualizzato sotto l'espressione durante la digitazione. Una 
 <details>
 <summary><b>Aspetto</b></summary>
 
-Le impostazioni si aprono con il pulsante “Impostazioni” sul display. Entrambi i temi utilizzano l'estensione [Okto](https://sailxx.github.io/Okto/) layout: tasti rotondi, display senza cornice con cifre grandi, caratteri Golos Text e JetBrains Mono. L'accento è l'arancione dell'icona dell'app: il tasto uguale e i segni dell'operatore. Un tasto rotondo premuto si inserisce in un quadrato arrotondato.
+Le impostazioni si aprono con il pulsante “Impostazioni” sul display. Entrambi i temi utilizzano l'estensione [Okto](https://sailxx-apps.github.io/Okto/) layout: tasti rotondi, display senza cornice con cifre grandi, caratteri Golos Text e JetBrains Mono. L'accento è l'arancione dell'icona dell'app: il tasto uguale e i segni dell'operatore. Un tasto rotondo premuto si inserisce in un quadrato arrotondato.
 
 - **Buio** — sfondo in grafite, cifre chiare.
 - **Leggero** — lo stesso layout su sfondo chiaro; l'operatore arancione è oscurato per garantire la leggibilità.

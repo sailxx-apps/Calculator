@@ -45,7 +45,7 @@ Výsledek se při psaní zobrazuje pod výrazem. Dlouhé stisknutí na displeji 
 <details>
 <summary><b>Vzhled</b></summary>
 
-Nastavení otevřete tlačítkem „Nastavení“ na displeji. Obě témata využívají [Okto](https://sailxx.github.io/Okto/) rozložení: kulaté klávesy, bezrámečkový displej s velkými číslicemi, fonty Golos Text a JetBrains Mono. Akcent je oranžová z ikony aplikace: klávesa rovná se a znaky operátora. Stlačená kulatá klávesa se vmáčkne do zaobleného čtverce.
+Nastavení otevřete tlačítkem „Nastavení“ na displeji. Obě témata využívají [Okto](https://sailxx-apps.github.io/Okto/) rozložení: kulaté klávesy, bezrámečkový displej s velkými číslicemi, fonty Golos Text a JetBrains Mono. Akcent je oranžová z ikony aplikace: klávesa rovná se a znaky operátora. Stlačená kulatá klávesa se vmáčkne do zaobleného čtverce.
 
 - **Tmavý** — grafitové pozadí, světlé číslice.
 - **Světlo** — stejné rozložení na světlém pozadí; Oranžový ovladač je ztmavený kvůli čitelnosti.

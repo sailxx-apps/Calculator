@@ -45,7 +45,7 @@ Kết quả được hiển thị dưới biểu thức khi bạn gõ. Nhấn v�
 <details>
 <summary><b>Vẻ bề ngoài</b></summary>
 
-Cài đặt mở bằng nút “Cài đặt” trên màn hình. Cả hai chủ đề đều sử dụng [Okto](https://sailxx.github.io/Okto/) bố cục: phím tròn, màn hình không khung với chữ số lớn, phông chữ Golos Text và JetBrains Mono. Điểm nhấn là màu cam từ biểu tượng ứng dụng: phím bằng và dấu toán tử. Một phím tròn được nhấn sẽ ép thành một hình vuông tròn.
+Cài đặt mở bằng nút “Cài đặt” trên màn hình. Cả hai chủ đề đều sử dụng [Okto](https://sailxx-apps.github.io/Okto/) bố cục: phím tròn, màn hình không khung với chữ số lớn, phông chữ Golos Text và JetBrains Mono. Điểm nhấn là màu cam từ biểu tượng ứng dụng: phím bằng và dấu toán tử. Một phím tròn được nhấn sẽ ép thành một hình vuông tròn.
 
 - **Tối tăm** — nền than chì, chữ số nhẹ.
 - **Ánh sáng** — bố cục tương tự trên nền sáng; toán tử màu cam được làm tối để dễ đọc.

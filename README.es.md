@@ -45,7 +45,7 @@ El resultado se muestra debajo de la expresión mientras escribe. Una pulsación
 <details>
 <summary><b>Apariencia</b></summary>
 
-La configuración se abre con el botón "Configuración" en la pantalla. Ambos temas utilizan el [Okto](https://sailxx.github.io/Okto/) Diseño: teclas redondas, pantalla sin marco con dígitos grandes, fuentes Golos Text y JetBrains Mono. El acento es el color naranja del ícono de la aplicación: la tecla igual y los signos del operador. Una tecla redonda presionada se convierte en un cuadrado redondeado.
+La configuración se abre con el botón "Configuración" en la pantalla. Ambos temas utilizan el [Okto](https://sailxx-apps.github.io/Okto/) Diseño: teclas redondas, pantalla sin marco con dígitos grandes, fuentes Golos Text y JetBrains Mono. El acento es el color naranja del ícono de la aplicación: la tecla igual y los signos del operador. Una tecla redonda presionada se convierte en un cuadrado redondeado.
 
 - **Oscuro** — fondo de grafito, dígitos claros.
 - **Luz** — el mismo diseño sobre un fondo claro; el naranja del operador está oscurecido para mayor legibilidad.
